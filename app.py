@@ -5,8 +5,8 @@ from flask import Flask, request, redirect, send_file, jsonify
 
 app = Flask(__name__)
 
-RECAPTCHA_SECRET = os.environ.get("RECAPTCHA_SECRET", "6LeGpkEuAAAAAPqWMGA18rJFDyTGaNJW49lEWXU0")
-TURNSTILE_SECRET = os.environ.get("TURNSTILE_SECRET", "0x4AAAAAAGkX-wXdr-tgnqXauF2py8gcQsY")
+RECAPTCHA_SECRET = os.environ.get("RECAPTCHA_SECRET", "6LdrVkEuAAAAAHC4Q0f4iYTwiRfnRMdAdev1nAhM")
+TURNSTILE_SECRET = os.environ.get("TURNSTILE_SECRET", "0x4AAAAAAGj20JlwMaXF5Np1IqNemLYqvrc")
 
 @app.route("/")
 def index():
